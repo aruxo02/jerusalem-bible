@@ -26,27 +26,41 @@ publica en un minuto.
 
 ## Activar GitHub Pages (una sola vez)
 
-Settings → Pages → Build and deployment → Source: **Deploy from a branch** → Branch:
-**main** y carpeta **/ (root)** → Save.
+Ahora `main` solo tiene una página «Coming soon». Primero, lleva este contenido a `main` (fusiona
+en `main` la rama de trabajo de la web). Después: Settings → Pages → Build and deployment → Source:
+**Deploy from a branch** → Branch: **main** y carpeta **/ (root)** → Save.
 
-## Faltan las capturas
+La app enlaza `privacidad.html` (Settings → Support the app); el nombre del fichero no debe
+cambiar.
 
-Se harán con la app en inglés terminada. Mientras, `img/capturas/` tiene imágenes provisionales
-(«Screenshot coming soon»): basta con sustituirlas, con el mismo nombre y tamaño.
+## Capturas
+
+Hechas con la app en inglés terminada (4.4.4), en su versión web, con Playwright: región
+**Estados Unidos**, jueves **28 de enero de 2027** (santo Tomás de Aquino), por la mañana. Las
+tres experiencias de `08-experiencias` son textos de ejemplo escritos para la captura (la versión
+web no llega al servidor); cuando haya experiencias reales en inglés, se puede repetir.
 
 | Carpeta | Tamaño | Ficheros |
 | --- | --- | --- |
-| `img/capturas/` | 430 × 932 (.webp) | `01-inicio` … `09-utilidades` |
-| `tienda/google-play/capturas/` | 1080 × 1920 (.png) | los mismos nueve nombres |
-| `tienda/app-store/iphone-6.9/` | 1290 × 2796 (.png) | los mismos nueve nombres |
-| `tienda/app-store/ipad-13/` | 2064 × 2752 (.png) | los mismos nueve nombres |
+| `img/capturas/` | 430 × 932 (.webp) | `00-inicio` (la de la portada) y las nueve de abajo |
+| `tienda/google-play/capturas/` | 1080 × 1920 (.png) | las nueve (Google Play admite 8: deja fuera la última) |
+| `tienda/app-store/iphone-6.9/` | 1290 × 2796 (.png) | las nueve |
+| `tienda/app-store/ipad-13/` | 2064 × 2752 (.png) | las nueve |
 
-Nombres: `01-inicio`, `02-biblia`, `03-versiculo`, `04-laudes`, `05-lecturas`, `06-rosario`,
-`07-comparar`, `08-mapa`, `09-utilidades`.
+Orden: `01-misa` (Misa del día), `02-laudes`, `03-biblia` (Juan 1), `04-catena` (comentario del
+Evangelio), `05-santo` (santo Tomás de Aquino), `06-cantoral` («The Lord Is My Shepherd»),
+`07-catecismo`, `08-experiencias`, `09-oraciones`.
 
-Al subir las de `tienda/`, cambia en `tienda/index.html` cada lista de nombres por enlaces de
-descarga. Falta también el vídeo del servicio en primer plano (campana del silencio), grabado con
-la app en inglés.
+Falta el vídeo del servicio en primer plano (campana del silencio) que pide Google Play, grabado
+con la app en inglés: ver `tienda/`.
+
+## El nombre «Jerusalem Bible»
+
+*The Jerusalem Bible* (1966) y *The New Jerusalem Bible* (1985) son traducciones con derechos
+(Darton, Longman & Todd y Penguin Random House). La app usa la World English Bible, sin notas, y
+la web y la ficha lo dicen («not the text of The Jerusalem Bible»), pero Google, Apple o la
+editorial pueden poner reparos al nombre. Conviene tener pensado otro (por ejemplo, con
+«Catholic Bible» o «Daily Mass» en el título) por si la revisión lo pide.
 
 ## Cuando la app esté publicada
 
