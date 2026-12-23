@@ -36,9 +36,10 @@ cambiar.
 ## Capturas
 
 Hechas con la app en inglés terminada (4.4.4), en su versión web, con Playwright: región
-**Estados Unidos**, jueves **28 de enero de 2027** (santo Tomás de Aquino), por la mañana. Las
-tres experiencias de `08-experiencias` son textos de ejemplo escritos para la captura (la versión
-web no llega al servidor); cuando haya experiencias reales en inglés, se puede repetir.
+**Estados Unidos**, jueves **28 de enero de 2027** (santo Tomás de Aquino), por la mañana. No
+hay textos inventados: ninguna captura enseña experiencias ni sugerencias (la versión web no llega
+al servidor, así que la tarjeta de Experiencias no sale en Inicio). Si algún día se quiere una
+captura de Experiencias, que sea con experiencias reales ya publicadas.
 
 | Carpeta | Tamaño | Ficheros |
 | --- | --- | --- |
@@ -49,7 +50,7 @@ web no llega al servidor); cuando haya experiencias reales en inglés, se puede 
 
 Orden: `01-misa` (Misa del día), `02-laudes`, `03-biblia` (Juan 1), `04-catena` (comentario del
 Evangelio), `05-santo` (santo Tomás de Aquino), `06-cantoral` («The Lord Is My Shepherd»),
-`07-catecismo`, `08-experiencias`, `09-oraciones`.
+`07-catecismo`, `08-leccionario` (Leccionario con el selector de fecha), `09-oraciones`.
 
 Falta el vídeo del servicio en primer plano (campana del silencio) que pide Google Play, grabado
 con la app en inglés: ver `tienda/`.
