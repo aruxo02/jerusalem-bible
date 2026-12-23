@@ -1,6 +1,6 @@
-# Jerusalem Bible — web de la app
+# Catholic Bible — web de la app
 
-Página de presentación, política de privacidad y ayuda de la app **Jerusalem Bible** (la edición
+Página de presentación, política de privacidad y ayuda de la app **Catholic Bible** (la edición
 en inglés) para Android e iOS, publicada con GitHub Pages:
 
 - Presentación: https://aruxo02.github.io/jerusalem-bible/
@@ -55,13 +55,14 @@ Evangelio), `05-santo` (santo Tomás de Aquino), `06-cantoral` («The Lord Is My
 Falta el vídeo del servicio en primer plano (campana del silencio) que pide Google Play, grabado
 con la app en inglés: ver `tienda/`.
 
-## El nombre «Jerusalem Bible»
+## El nombre
 
-*The Jerusalem Bible* (1966) y *The New Jerusalem Bible* (1985) son traducciones con derechos
-(Darton, Longman & Todd y Penguin Random House). La app usa la World English Bible, sin notas, y
-la web y la ficha lo dicen («not the text of The Jerusalem Bible»), pero Google, Apple o la
-editorial pueden poner reparos al nombre. Conviene tener pensado otro (por ejemplo, con
-«Catholic Bible» o «Daily Mass» en el título) por si la revisión lo pide.
+La app se llama **Catholic Bible** (en las tiendas, «Catholic Bible (parallels)»; paquete
+`com.lopezotero.catholicbible`). Antes se llamaba «Jerusalem Bible», que es el título de una
+traducción con derechos (Darton, Longman & Todd y Penguin Random House); la app usa la World
+English Bible. No usar aquel título en la web, la ficha, las palabras clave ni las imágenes, salvo
+para aclarar que no es ese texto. El repositorio conserva el nombre `jerusalem-bible` porque la app
+enlaza aquí su política de privacidad: no renombrarlo.
 
 ## Cuando la app esté publicada
 
